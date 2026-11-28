@@ -43,6 +43,8 @@ html {
 
 .article {
   background-color: #7E1DC3;
+  grid-row: 3 / 4;
+  grid-column: 2 / 3;
 }
 
 .footer {
